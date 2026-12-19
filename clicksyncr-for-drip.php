@@ -3,7 +3,7 @@
  * Plugin Name: ClickSyncr for Drip – Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Fluent Forms, Formidable & Forminator
  * Plugin URI: https://clicksyncr.com/integrations/drip
  * Description: Connect your forms to Drip. Sync every submission from Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Fluent Forms, Formidable, or Forminator to a Drip email series campaign as a subscriber, with custom-field mapping and consent control.
- * Version: 26.12.17.15
+ * Version: 26.12.19.11
  * Author: ClickSyncr
  * Author URI: https://profiles.wordpress.org/clicksyncr
  * License: GPL v2 or later
